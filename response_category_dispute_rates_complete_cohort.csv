@@ -1,0 +1,8 @@
+response_category,complaints,known_dispute_n,disputed_n,dispute_rate_pct
+Closed without relief,17868,17868,4811,26.9252
+Closed with explanation,566693,566693,121916,21.5136
+Closed,17473,17473,3606,20.6376
+Closed with relief,5304,5304,708,13.3484
+Closed with non-monetary relief,93823,93823,11062,11.7903
+Closed with monetary relief,50613,50613,5426,10.7206
+Untimely response,3330,3330,2,0.0601

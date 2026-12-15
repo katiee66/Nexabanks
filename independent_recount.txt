@@ -1,0 +1,14 @@
+Independent recount using Python standard-library csv.DictReader (separate from pandas analysis)
+Source: Consumer_Complaints.csv
+Rows counted: 903983
+Columns in header: 18
+Timely response? counts: {'Yes': 879376, 'No': 24607}
+Consumer disputed? counts: {'No': 620197, 'Yes': 148378, 'N/A': 135408}
+Unique Complaint ID count: 903983
+Duplicate Complaint ID count: 0
+
+Reconciliation:
+- Timely Yes + No = 903983 = 903983
+- Consumer disputed? Yes + No + N/A = 903983 = 903983
+
+Note: pandas treats the literal source value N/A as a missing value by default. The standard-library recount preserves the literal N/A category. Both approaches produce the same count of 135,408 missing dispute statuses.

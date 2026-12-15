@@ -1,0 +1,8 @@
+Check ID,Check,Expected / result,Method,Status
+C1,Timely response Yes + No equals total rows,"879,376 + 24,607 = 903,983",Raw-column recomputation,Pass
+C2,Consumer dispute Yes + No + missing equals total rows,"148,378 + 620,197 + 135,408 = 903,983",Raw-column recomputation,Pass
+C3,Unique complaint identifiers,"903,983 unique IDs across 903,983 rows; duplicates = 0",Independent pandas nunique/duplicated check,Pass
+C4,Complete dispute cohort has no missing dispute statuses,"755,104 rows; missing = 0",Filter raw date then count nulls,Pass
+C5,Banking product subset count,"206,438 rows using six exact product labels",Exact-value filter and row count,Pass
+C6,Response category rates use only known dispute status,"755,104 category-level records",Sum category denominators and reconcile to cohort,Pass
+C7,Independent parser reconciliation,"csv.DictReader independently counted 903,983 rows; Yes+No+N/A dispute values = 903,983",Python standard-library csv parser (not pandas),Pass

@@ -1,0 +1,676 @@
+{
+  "company": "NexaBank (fictional)",
+  "project_title": "NexaBank Complaint Intelligence",
+  "research_question": "Should NexaBank introduce a severity- and complexity-based complaint-resolution and escalation framework that prioritises effective customer outcomes rather than relying primarily on response-time performance?",
+  "source": {
+    "dataset_name": "Consumer Complaints",
+    "publisher_on_kaggle": "Sebastien Verpile (Kaggle uploader)",
+    "original_source": "Consumer Financial Protection Bureau (CFPB)",
+    "kaggle_url": "https://www.kaggle.com/datasets/sebastienverpile/consumercomplaintsdata",
+    "filename": "Consumer_Complaints.csv",
+    "rows": 903983,
+    "columns": 18,
+    "date_received_min": "2011-12-01",
+    "date_received_max": "2017-11-15",
+    "licence": "Verify on Kaggle dataset page before submission; not asserted here."
+  },
+  "full_dataset": {
+    "rows": 903983,
+    "timely_yes": 879376,
+    "timely_no": 24607,
+    "timely_yes_pct": 97.2779,
+    "dispute_yes": 148378,
+    "dispute_no": 620197,
+    "dispute_missing": 135408,
+    "dispute_known": 768575,
+    "dispute_rate_known_pct": 19.3056,
+    "unique_complaint_ids": true
+  },
+  "complete_dispute_cohort": {
+    "definition": "Complaints received before 1 April 2017; includes December 2011 through March 2017.",
+    "rows": 755104,
+    "dispute_yes": 147531,
+    "dispute_no": 607573,
+    "dispute_missing": 0,
+    "timely_yes_dispute_rate_pct": 19.7556,
+    "timely_no_dispute_rate_pct": 12.0458
+  },
+  "banking_scope": {
+    "included_labels": [
+      "Bank account or service",
+      "Checking or savings account",
+      "Money transfers",
+      "Credit card",
+      "Credit card or prepaid card",
+      "Prepaid card"
+    ],
+    "full": {
+      "n": 206438,
+      "known": 184573,
+      "yes": 35550,
+      "rate_pct": 19.2607
+    },
+    "complete_cohort": {
+      "n": 181835,
+      "known": 181835,
+      "yes": 35436,
+      "rate_pct": 19.488
+    },
+    "product_breakdown": [
+      {
+        "product": "Bank account or service",
+        "complaints": 84971,
+        "n": 84971,
+        "known": 84971,
+        "yes": 15985,
+        "rate_pct": 18.8123
+      },
+      {
+        "product": "Credit card",
+        "complaints": 87865,
+        "n": 87865,
+        "known": 87865,
+        "yes": 18141,
+        "rate_pct": 20.6464
+      },
+      {
+        "product": "Money transfers",
+        "complaints": 5263,
+        "n": 5263,
+        "known": 5263,
+        "yes": 776,
+        "rate_pct": 14.7444
+      },
+      {
+        "product": "Prepaid card",
+        "complaints": 3736,
+        "n": 3736,
+        "known": 3736,
+        "yes": 534,
+        "rate_pct": 14.2934
+      }
+    ]
+  },
+  "response_categories_complete_cohort": [
+    {
+      "response_category": "Closed without relief",
+      "complaints": 17868,
+      "known_dispute_n": 17868,
+      "disputed_n": 4811,
+      "dispute_rate_pct": 26.9252
+    },
+    {
+      "response_category": "Closed with explanation",
+      "complaints": 566693,
+      "known_dispute_n": 566693,
+      "disputed_n": 121916,
+      "dispute_rate_pct": 21.5136
+    },
+    {
+      "response_category": "Closed",
+      "complaints": 17473,
+      "known_dispute_n": 17473,
+      "disputed_n": 3606,
+      "dispute_rate_pct": 20.6376
+    },
+    {
+      "response_category": "Closed with relief",
+      "complaints": 5304,
+      "known_dispute_n": 5304,
+      "disputed_n": 708,
+      "dispute_rate_pct": 13.3484
+    },
+    {
+      "response_category": "Closed with non-monetary relief",
+      "complaints": 93823,
+      "known_dispute_n": 93823,
+      "disputed_n": 11062,
+      "dispute_rate_pct": 11.7903
+    },
+    {
+      "response_category": "Closed with monetary relief",
+      "complaints": 50613,
+      "known_dispute_n": 50613,
+      "disputed_n": 5426,
+      "dispute_rate_pct": 10.7206
+    },
+    {
+      "response_category": "Untimely response",
+      "complaints": 3330,
+      "known_dispute_n": 3330,
+      "disputed_n": 2,
+      "dispute_rate_pct": 0.0601
+    }
+  ],
+  "annual": [
+    {
+      "year": 2011,
+      "complaints": 2536,
+      "timely_yes": 2285,
+      "timely_known": 2536,
+      "dispute_yes": 573,
+      "dispute_known": 2536,
+      "dispute_rate_pct": 22.5946
+    },
+    {
+      "year": 2012,
+      "complaints": 72373,
+      "timely_yes": 69865,
+      "timely_known": 72373,
+      "dispute_yes": 16427,
+      "dispute_known": 72373,
+      "dispute_rate_pct": 22.6977
+    },
+    {
+      "year": 2013,
+      "complaints": 108218,
+      "timely_yes": 106948,
+      "timely_known": 108218,
+      "dispute_yes": 22594,
+      "dispute_known": 108218,
+      "dispute_rate_pct": 20.8782
+    },
+    {
+      "year": 2014,
+      "complaints": 153053,
+      "timely_yes": 149410,
+      "timely_known": 153053,
+      "dispute_yes": 29711,
+      "dispute_known": 153053,
+      "dispute_rate_pct": 19.4122
+    },
+    {
+      "year": 2015,
+      "complaints": 168520,
+      "timely_yes": 163648,
+      "timely_known": 168520,
+      "dispute_yes": 34283,
+      "dispute_known": 168520,
+      "dispute_rate_pct": 20.3436
+    },
+    {
+      "year": 2016,
+      "complaints": 191505,
+      "timely_yes": 184774,
+      "timely_known": 191505,
+      "dispute_yes": 34788,
+      "dispute_known": 191505,
+      "dispute_rate_pct": 18.1656
+    },
+    {
+      "year": 2017,
+      "complaints": 207778,
+      "timely_yes": 202446,
+      "timely_known": 207778,
+      "dispute_yes": 10002,
+      "dispute_known": 72370,
+      "dispute_rate_pct": 13.8206
+    }
+  ],
+  "monthly": [
+    {
+      "month": "2011-12",
+      "complaints": 2536,
+      "disputed": 573,
+      "timely": 2285,
+      "dispute_rate_pct": 22.595
+    },
+    {
+      "month": "2012-01",
+      "complaints": 3230,
+      "disputed": 865,
+      "timely": 3038,
+      "dispute_rate_pct": 26.78
+    },
+    {
+      "month": "2012-02",
+      "complaints": 3509,
+      "disputed": 847,
+      "timely": 3373,
+      "dispute_rate_pct": 24.138
+    },
+    {
+      "month": "2012-03",
+      "complaints": 6230,
+      "disputed": 1426,
+      "timely": 6005,
+      "dispute_rate_pct": 22.889
+    },
+    {
+      "month": "2012-04",
+      "complaints": 5703,
+      "disputed": 1351,
+      "timely": 5466,
+      "dispute_rate_pct": 23.689
+    },
+    {
+      "month": "2012-05",
+      "complaints": 7617,
+      "disputed": 1628,
+      "timely": 7216,
+      "dispute_rate_pct": 21.373
+    },
+    {
+      "month": "2012-06",
+      "complaints": 7841,
+      "disputed": 1687,
+      "timely": 7485,
+      "dispute_rate_pct": 21.515
+    },
+    {
+      "month": "2012-07",
+      "complaints": 6755,
+      "disputed": 1706,
+      "timely": 6522,
+      "dispute_rate_pct": 25.255
+    },
+    {
+      "month": "2012-08",
+      "complaints": 6877,
+      "disputed": 1617,
+      "timely": 6667,
+      "dispute_rate_pct": 23.513
+    },
+    {
+      "month": "2012-09",
+      "complaints": 5493,
+      "disputed": 1289,
+      "timely": 5347,
+      "dispute_rate_pct": 23.466
+    },
+    {
+      "month": "2012-10",
+      "complaints": 6741,
+      "disputed": 1529,
+      "timely": 6591,
+      "dispute_rate_pct": 22.682
+    },
+    {
+      "month": "2012-11",
+      "complaints": 6139,
+      "disputed": 1240,
+      "timely": 6034,
+      "dispute_rate_pct": 20.199
+    },
+    {
+      "month": "2012-12",
+      "complaints": 6238,
+      "disputed": 1242,
+      "timely": 6121,
+      "dispute_rate_pct": 19.91
+    },
+    {
+      "month": "2013-01",
+      "complaints": 9741,
+      "disputed": 1774,
+      "timely": 9645,
+      "dispute_rate_pct": 18.212
+    },
+    {
+      "month": "2013-02",
+      "complaints": 8349,
+      "disputed": 1611,
+      "timely": 8278,
+      "dispute_rate_pct": 19.296
+    },
+    {
+      "month": "2013-03",
+      "complaints": 8784,
+      "disputed": 1743,
+      "timely": 8724,
+      "dispute_rate_pct": 19.843
+    },
+    {
+      "month": "2013-04",
+      "complaints": 8633,
+      "disputed": 1754,
+      "timely": 8568,
+      "dispute_rate_pct": 20.317
+    },
+    {
+      "month": "2013-05",
+      "complaints": 8170,
+      "disputed": 1818,
+      "timely": 8114,
+      "dispute_rate_pct": 22.252
+    },
+    {
+      "month": "2013-06",
+      "complaints": 8035,
+      "disputed": 1985,
+      "timely": 7985,
+      "dispute_rate_pct": 24.704
+    },
+    {
+      "month": "2013-07",
+      "complaints": 9271,
+      "disputed": 2200,
+      "timely": 9150,
+      "dispute_rate_pct": 23.73
+    },
+    {
+      "month": "2013-08",
+      "complaints": 9565,
+      "disputed": 2117,
+      "timely": 9452,
+      "dispute_rate_pct": 22.133
+    },
+    {
+      "month": "2013-09",
+      "complaints": 9636,
+      "disputed": 1985,
+      "timely": 9485,
+      "dispute_rate_pct": 20.6
+    },
+    {
+      "month": "2013-10",
+      "complaints": 9241,
+      "disputed": 1924,
+      "timely": 9120,
+      "dispute_rate_pct": 20.82
+    },
+    {
+      "month": "2013-11",
+      "complaints": 9319,
+      "disputed": 1828,
+      "timely": 9150,
+      "dispute_rate_pct": 19.616
+    },
+    {
+      "month": "2013-12",
+      "complaints": 9474,
+      "disputed": 1855,
+      "timely": 9277,
+      "dispute_rate_pct": 19.58
+    },
+    {
+      "month": "2014-01",
+      "complaints": 12619,
+      "disputed": 2410,
+      "timely": 12378,
+      "dispute_rate_pct": 19.098
+    },
+    {
+      "month": "2014-02",
+      "complaints": 13048,
+      "disputed": 2407,
+      "timely": 12822,
+      "dispute_rate_pct": 18.447
+    },
+    {
+      "month": "2014-03",
+      "complaints": 13943,
+      "disputed": 2537,
+      "timely": 13725,
+      "dispute_rate_pct": 18.196
+    },
+    {
+      "month": "2014-04",
+      "complaints": 13840,
+      "disputed": 2469,
+      "timely": 13531,
+      "dispute_rate_pct": 17.84
+    },
+    {
+      "month": "2014-05",
+      "complaints": 12169,
+      "disputed": 2251,
+      "timely": 11917,
+      "dispute_rate_pct": 18.498
+    },
+    {
+      "month": "2014-06",
+      "complaints": 12520,
+      "disputed": 2390,
+      "timely": 12253,
+      "dispute_rate_pct": 19.089
+    },
+    {
+      "month": "2014-07",
+      "complaints": 13417,
+      "disputed": 2601,
+      "timely": 13126,
+      "dispute_rate_pct": 19.386
+    },
+    {
+      "month": "2014-08",
+      "complaints": 13188,
+      "disputed": 2643,
+      "timely": 12839,
+      "dispute_rate_pct": 20.041
+    },
+    {
+      "month": "2014-09",
+      "complaints": 12465,
+      "disputed": 2601,
+      "timely": 12144,
+      "dispute_rate_pct": 20.866
+    },
+    {
+      "month": "2014-10",
+      "complaints": 12902,
+      "disputed": 2711,
+      "timely": 12501,
+      "dispute_rate_pct": 21.012
+    },
+    {
+      "month": "2014-11",
+      "complaints": 11258,
+      "disputed": 2278,
+      "timely": 10920,
+      "dispute_rate_pct": 20.234
+    },
+    {
+      "month": "2014-12",
+      "complaints": 11684,
+      "disputed": 2413,
+      "timely": 11254,
+      "dispute_rate_pct": 20.652
+    },
+    {
+      "month": "2015-01",
+      "complaints": 12630,
+      "disputed": 2623,
+      "timely": 12245,
+      "dispute_rate_pct": 20.768
+    },
+    {
+      "month": "2015-02",
+      "complaints": 12685,
+      "disputed": 2602,
+      "timely": 12283,
+      "dispute_rate_pct": 20.512
+    },
+    {
+      "month": "2015-03",
+      "complaints": 14519,
+      "disputed": 3108,
+      "timely": 14087,
+      "dispute_rate_pct": 21.406
+    },
+    {
+      "month": "2015-04",
+      "complaints": 13759,
+      "disputed": 2914,
+      "timely": 13306,
+      "dispute_rate_pct": 21.179
+    },
+    {
+      "month": "2015-05",
+      "complaints": 13688,
+      "disputed": 2957,
+      "timely": 13311,
+      "dispute_rate_pct": 21.603
+    },
+    {
+      "month": "2015-06",
+      "complaints": 14521,
+      "disputed": 3251,
+      "timely": 14106,
+      "dispute_rate_pct": 22.388
+    },
+    {
+      "month": "2015-07",
+      "complaints": 15921,
+      "disputed": 3214,
+      "timely": 15455,
+      "dispute_rate_pct": 20.187
+    },
+    {
+      "month": "2015-08",
+      "complaints": 15771,
+      "disputed": 3033,
+      "timely": 15346,
+      "dispute_rate_pct": 19.232
+    },
+    {
+      "month": "2015-09",
+      "complaints": 14339,
+      "disputed": 2817,
+      "timely": 13973,
+      "dispute_rate_pct": 19.646
+    },
+    {
+      "month": "2015-10",
+      "complaints": 14904,
+      "disputed": 2788,
+      "timely": 14499,
+      "dispute_rate_pct": 18.706
+    },
+    {
+      "month": "2015-11",
+      "complaints": 12899,
+      "disputed": 2562,
+      "timely": 12500,
+      "dispute_rate_pct": 19.862
+    },
+    {
+      "month": "2015-12",
+      "complaints": 12884,
+      "disputed": 2414,
+      "timely": 12537,
+      "dispute_rate_pct": 18.736
+    },
+    {
+      "month": "2016-01",
+      "complaints": 13842,
+      "disputed": 2632,
+      "timely": 13383,
+      "dispute_rate_pct": 19.015
+    },
+    {
+      "month": "2016-02",
+      "complaints": 14147,
+      "disputed": 2626,
+      "timely": 13721,
+      "dispute_rate_pct": 18.562
+    },
+    {
+      "month": "2016-03",
+      "complaints": 16618,
+      "disputed": 3108,
+      "timely": 16112,
+      "dispute_rate_pct": 18.703
+    },
+    {
+      "month": "2016-04",
+      "complaints": 15608,
+      "disputed": 2948,
+      "timely": 15167,
+      "dispute_rate_pct": 18.888
+    },
+    {
+      "month": "2016-05",
+      "complaints": 15519,
+      "disputed": 2957,
+      "timely": 15097,
+      "dispute_rate_pct": 19.054
+    },
+    {
+      "month": "2016-06",
+      "complaints": 16071,
+      "disputed": 2929,
+      "timely": 15645,
+      "dispute_rate_pct": 18.225
+    },
+    {
+      "month": "2016-07",
+      "complaints": 16044,
+      "disputed": 2814,
+      "timely": 15639,
+      "dispute_rate_pct": 17.539
+    },
+    {
+      "month": "2016-08",
+      "complaints": 17697,
+      "disputed": 3075,
+      "timely": 17180,
+      "dispute_rate_pct": 17.376
+    },
+    {
+      "month": "2016-09",
+      "complaints": 17587,
+      "disputed": 3244,
+      "timely": 16866,
+      "dispute_rate_pct": 18.445
+    },
+    {
+      "month": "2016-10",
+      "complaints": 17821,
+      "disputed": 3161,
+      "timely": 16898,
+      "dispute_rate_pct": 17.738
+    },
+    {
+      "month": "2016-11",
+      "complaints": 15209,
+      "disputed": 2469,
+      "timely": 14394,
+      "dispute_rate_pct": 16.234
+    },
+    {
+      "month": "2016-12",
+      "complaints": 15342,
+      "disputed": 2825,
+      "timely": 14672,
+      "dispute_rate_pct": 18.414
+    },
+    {
+      "month": "2017-01",
+      "complaints": 21011,
+      "disputed": 3582,
+      "timely": 20250,
+      "dispute_rate_pct": 17.048
+    },
+    {
+      "month": "2017-02",
+      "complaints": 18120,
+      "disputed": 2857,
+      "timely": 17470,
+      "dispute_rate_pct": 15.767
+    },
+    {
+      "month": "2017-03",
+      "complaints": 19768,
+      "disputed": 2716,
+      "timely": 19127,
+      "dispute_rate_pct": 13.739
+    }
+  ],
+  "data_quality": {
+    "first_month_with_any_dispute_missing": "2017-04",
+    "first_month_entirely_missing": "2017-05",
+    "last_fully_complete_month": "2017-03",
+    "timely_status_missing": 0,
+    "consumer_dispute_missing": 135408,
+    "duplicate_complaint_ids": 0
+  },
+  "limitations": [
+    "The dataset does not contain a customer-confirmed resolution date or direct satisfaction score.",
+    "Consumer disputed? is a specific historical indicator, not a complete measure of dissatisfaction or unresolved complaints.",
+    "The dataset is not a NexaBank dataset and is not representative exclusively of digital-only banks.",
+    "Complaint records and CFPB publication rules may affect which cases appear and when.",
+    "The Consumer disputed? field is fully populated only through March 2017; April 2017 is partial and May 2017 onward is missing."
+  ],
+  "interpretation_note": "Associations are descriptive, not causal. A higher dispute rate among timely responses does not establish that timeliness causes disputes."
+}

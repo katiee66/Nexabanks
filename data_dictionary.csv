@@ -1,0 +1,14 @@
+Field,Meaning (working definition),Use and caution
+Date received,Date complaint was received by CFPB,Used for period and trend analysis
+Product,Financial product category selected for complaint,Used to define banking-related product scope
+Issue,Primary complaint issue category,Potential severity/complexity proxy only; not a true severity measure
+Sub-product,More specific product classification,Descriptive segmentation
+Consumer complaint narrative,Narrative text where supplied and permitted,Qualitative customer voice; redacted/limited and not complete
+Company response to consumer,Recorded response category,Outcome proxy; not proof of customer-confirmed resolution
+Timely response?,CFPB timeliness indicator,Response-process measure; not resolution quality
+Consumer disputed?,Whether consumer disputed the company's response in historical CFPB process,Limited outcome proxy; missingness must be handled
+Submitted via,Channel through which complaint was submitted,Accessibility/channel analysis
+Tags,"Selected consumer tags, e.g. Older American or Servicemember",Potential accessibility/context analysis
+Date sent to company,Date CFPB sent complaint to company,Not company resolution date
+Company,Company named in complaint record,Historical industry context; not NexaBank
+Complaint ID,Complaint record identifier,Uniqueness and audit checks
