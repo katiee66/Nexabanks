@@ -32,8 +32,22 @@
     "dispute_yes": 147531,
     "dispute_no": 607573,
     "dispute_missing": 0,
-    "timely_yes_dispute_rate_pct": 19.7556,
-    "timely_no_dispute_rate_pct": 12.0458
+   
+"timely_yes_dispute_rate_pct": 19.7556,
+"timely_no_dispute_rate_pct": 12.0458,
+"timely_dispute_rates": {
+  "Yes": {
+    "rate_pct": 19.7556,
+    "disputed_yes": 144962,
+    "denominator": 733777
+  },
+  "No": {
+    "rate_pct": 12.0458,
+    "disputed_yes": 2569,
+    "denominator": 21327
+  }
+}
+
   },
   "banking_scope": {
     "included_labels": [
