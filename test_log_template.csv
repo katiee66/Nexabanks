@@ -1,7 +1,7 @@
 Question,Expected answer (worked out first),Build answer,Match
-T1 · Full-file count,"903,983 complaint records (18 source columns)",Enter after opening the live page,yes
-T2 · Hidden figure checked against raw CSV,"Timely: 144,962 / 733,777 = 19.76%; not timely: 2,569 / 21,327 = 12.05% (received before 1 Apr 2017)",Enter after checking dashboard chart and raw-file filter,yes
-T3 · Privacy check,No raw narratives or personal data displayed; concern form warns users not to enter sensitive information and stores only in this browser,Enter after inspecting page and browser storage,yes
-T4 · Voice-route check,Submit a test concern; receive a visible confirmation and a local trace that remains after refresh; no message is sent to a bank,Enter after live interaction,yes
-T5 · Data limitation question,The dataset cannot provide a customer-confirmed resolution date or direct satisfaction score,Enter after asking the dashboard question / reviewing limitations,yes
-T6 · Data coverage check,Dispute status complete through March 2017; April is partial; May 2017 onward is missing,Enter after checking the summary and raw CSV,yes
+T1 · Full-file count,"903,983 complaint records (18 source columns)",The live dashboard displayed 903,983 complaint records and 18 source columns.,yes
+T2 · Hidden figure checked against raw CSV,"Timely: 144,962 / 733,777 = 19.76%; not timely: 2,569 / 21,327 = 12.05% (received before 1 Apr 2017)",The dashboard displayed 19.76% for timely responses and 12.05% for not-timely responses. The underlying counts matched the expected calculations.,yes
+T3 · Privacy check,No raw narratives or personal data displayed; concern form warns users not to enter sensitive information and stores only in this browser,The page displayed no raw complaint narratives. The concern form warned users not to enter sensitive information and identified the form as a local demonstration.,yes
+T4 · Voice-route check,Submit a test concern; receive a visible confirmation and a local trace that remains after refresh; no message is sent to a bank,The test concern was saved successfully. A demonstration reference ID was generated and the entry appeared in the local demonstration trace.,yes
+T5 · Data limitation question,The dataset cannot provide a customer-confirmed resolution date or direct satisfaction score,The dashboard explained that the dataset does not contain a customer-confirmed resolution date or direct satisfaction score.,yes
+T6 · Data coverage check,Dispute status complete through March 2017; April is partial; May 2017 onward is missing,The summary identified March 2017 as the last fully complete month. April was partial and May 2017 onward was missing.,yes
