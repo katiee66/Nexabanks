@@ -1,1 +1,24 @@
+# Data Analysis and Unexpected Findings
 
+My original assumption was that faster complaint responses would lead to better customer outcomes. However, when I examined the dataset, I noticed that some important information was missing.
+
+One unexpected finding was that the dispute rate for timely responses was 19.76%, compared with 12.05% for responses that were not timely. I became concerned about the 135,408 missing dispute status records because they could affect the accuracy and reliability of my calculations.
+
+To check the accuracy of my results, I decided to use an independent Python `csv.DictReader` recount. I compared the results from my original analysis with the independently verified figures. The checks supported using 755,104 records as the complete cohort for dispute-rate comparisons.
+
+However, I could not conclude that faster responses caused more disputes because the dataset was observational and did not include all the information needed to explain the differences.
+
+This changed my original approach because I realised that response speed alone was not enough to measure successful complaint handling. My next step was to present both response timeliness and dispute rates in my dashboard, while clearly explaining the data limitations.
+
+
+# My Experience Building the NexaBank Dashboard
+
+The most difficult part of developing my NexaBank dashboard was deciding how to present the research findings clearly without misleading users. I decided to display response timeliness alongside dispute rates because I wanted managers to understand that responding quickly does not always mean that a customer's complaint has been successfully resolved.
+
+Through this project, I learned that good complaint handling should focus on the actual customer outcome rather than response-time performance alone. I also realised that complaints may have different levels of severity and complexity, so they should not necessarily follow the same escalation process.
+
+Another important decision was making the customer concern form a local demonstration rather than a real submission system. I did this because the prototype was not connected to NexaBank's actual banking systems, and I did not want users to believe their personal information or complaints were being submitted to the bank.
+
+If this proposal were implemented in a real digital bank, I would improve its security, connect it to an approved backend system and test it with real users. I would also introduce clearer complaint ownership and use customer feedback to support management accountability and continuous improvement.
+
+Overall, this experience taught me how to turn data analysis into a practical management proposal while recognising its limitations.
