@@ -48,9 +48,39 @@ See `evidence/data_dictionary.csv` for the working definitions and use/caution f
 
 ## E. Claims tested
 
-1. **Regulator claim:** CFPB's current Consumer Complaint Database page states that 99% of complaints sent to companies get timely responses. **Verdict: Can't tell** whether that current claim is contradicted by this historical extract. This CSV covers 2011–2017; the CFPB's current public statement does not use a directly comparable stated period/population. The extract itself has 97.28% marked timely.
-2. **AI-generated claim:** “Timely responses necessarily correspond to fewer consumer disputes.” **Verdict: Does not hold as a descriptive statement in the complete cohort.** Observed rates are 19.76% for timely and 12.05% for not-timely. This is not causal evidence and does not imply slower responses are desirable.
-3. **AI-generated claim:** “Complaints recorded as closed with monetary relief have a lower dispute rate than those recorded as closed without relief.” **Verdict: Holds descriptively** in the complete cohort (10.72% versus 26.93%). This does not prove that the relief caused the lower dispute rate or that customers confirmed satisfaction.
+### E. Claims tested
+
+**1. Regulator claim**
+
+Claim: The CFPB's Consumer Complaint Database webpage states that 99% of complaints sent to companies receive timely responses.
+
+Source: Consumer Financial Protection Bureau, Consumer Complaint Database (official webpage): https://www.consumerfinance.gov/data-research/consumer-complaints/
+
+Verdict: **Can't tell.**
+
+The historical CSV covers complaints received between December 2011 and November 2017, while the current CFPB webpage does not specify a directly comparable historical period and population for its 99% headline. The historical extract records 97.28% of complaints as timely. These figures cannot be treated as a direct contradiction because their periods and potentially their denominators differ.
+
+**2. AI-generated claim**
+
+Claim: "Timely responses necessarily correspond to fewer consumer disputes."
+
+Source: AI-generated analytical suggestion, checked against the complete dispute cohort in the Consumer Complaints dataset.
+
+Verdict: **Does not hold in this cohort.**
+
+The recorded dispute rate was 19.76% for timely responses (144,962 of 733,777) and 12.05% for not-timely responses (2,569 of 21,327). This descriptive comparison does not establish causation and does not imply that slower responses are preferable.
+
+**3. AI-generated claim**
+
+Claim: "Complaints recorded as closed with monetary relief have a lower dispute rate than those recorded as closed without relief."
+
+Source: AI-generated analytical suggestion, checked against the complete dispute cohort and recorded company response categories.
+
+Verdict: **Holds descriptively.**
+
+The recorded dispute rate was 10.72% for complaints closed with monetary relief (5,426 of 50,613), compared with 26.93% for complaints closed without relief (4,811 of 17,868). This association does not establish that monetary relief caused the lower dispute rate or that customers confirmed satisfaction.
+
+**Overall interpretation:** The three tests show why response timeliness, recorded response categories and customer feedback should be considered together. None of these historical associations independently measures confirmed customer satisfaction or proves causation.
 
 ## F. Numerical checks
 
