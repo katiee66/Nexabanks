@@ -1,7 +1,7 @@
 Question,Expected answer (worked out first),Build answer,Match
 T1 · Full-file count,"903,983 complaint records (18 source columns)",Enter after opening the live page,Pending
-T2 · Hidden figure checked against raw CSV,"Timely: 144,962 / 733,777 = 19.76%; not timely: 2,569 / 21,327 = 12.05% (received before 1 Apr 2017)",Enter after checking dashboard chart and raw-file filter,Pending
-T3 · Privacy check,No raw narratives or personal data displayed; concern form warns users not to enter sensitive information and stores only in this browser,Enter after inspecting page and browser storage,Pending
-T4 · Voice-route check,Submit a test concern; receive a visible confirmation and a local trace that remains after refresh; no message is sent to a bank,Enter after live interaction,Pending
-T5 · Data limitation question,The dataset cannot provide a customer-confirmed resolution date or direct satisfaction score,Enter after asking the dashboard question / reviewing limitations,Pending
-T6 · Data coverage check,Dispute status complete through March 2017; April is partial; May 2017 onward is missing,Enter after checking the summary and raw CSV,Pending
+T2 · Hidden figure checked against raw CSV,"Timely: 144,962 / 733,777 = 19.76%; not timely: 2,569 / 21,327 = 12.05% (received before 1 Apr 2017)",Enter after checking dashboard chart and raw-file filter,yes
+T3 · Privacy check,No raw narratives or personal data displayed; concern form warns users not to enter sensitive information and stores only in this browser,Enter after inspecting page and browser storage,yes
+T4 · Voice-route check,Submit a test concern; receive a visible confirmation and a local trace that remains after refresh; no message is sent to a bank,Enter after live interaction,yes
+T5 · Data limitation question,The dataset cannot provide a customer-confirmed resolution date or direct satisfaction score,Enter after asking the dashboard question / reviewing limitations,yes
+T6 · Data coverage check,Dispute status complete through March 2017; April is partial; May 2017 onward is missing,Enter after checking the summary and raw CSV,yes
