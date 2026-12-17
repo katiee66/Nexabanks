@@ -1,47 +1,51 @@
 # Decision Record — NexaBank Complaint Intelligence
+Decision 1 – Topic and leadership question
+Options: Investigate complaint volume, response speed and customer outcomes, or fraud detection.
+Criteria: Relevance to the Head of Customer Operations, available evidence and management usefulness.
+Decision: I chose to examine response speed in relation to customer outcomes, focusing on whether NexaBank should introduce severity- and complexity-based complaint escalation.
+What would change my mind: Evidence that the dataset lacked meaningful response or outcome indicators.
 
-## Decision 1 — Topic and leadership question
-**Options:** (a) investigate complaint volume alone; (b) investigate response speed versus customer outcome indicators; (c) investigate fraud detection.  
-**Criteria:** fit with the Head of Customer Operations role, availability of evidence, and whether a leader could approve or refuse a people/process change.  
-**Decision:** choose response speed versus customer outcomes, framed as whether to introduce severity- and complexity-based escalation.  
-**What would change my mind:** evidence that the dataset contains no meaningful response or outcome indicators. It does contain timeliness, company response categories and a historical consumer-dispute field, although none is a direct resolution measure.
+Decision 2 – Dataset selection
+Options: Conduct a survey, use the Kaggle Consumer Complaints CSV, or create synthetic complaints.
+Criteria: Dataset size, public accessibility, financial-services relevance and access.
+Decision: I selected the CSV containing 903,983 records and 18 columns. Kaggle identifies the CFPB as the original source and displays a CC0 licence. I used all records for analysis and smaller cohorts.
+What would change my mind: I would reconsider the dataset if figures could not be reproduced, variables proved unreliable, or the uploaded file did not reflect the original CFPB data. A newer source with evidence about digital banking and resolution may be preferable.
 
-## Decision 2 — Dataset
-**Options:** (a) use a small survey; (b) use the uploaded Kaggle Consumer Complaints CSV; (c) use synthetic complaints.  
-**Criteria:** at least 50,000 rows, public access, relevance to financial services and ability to inspect the full file.  
-**Decision:** use the 903,983-row, 18-column uploaded CSV. The Kaggle page identifies the CFPB as the original source and displays CC0 public-domain licensing. Keep all rows in the main analysis; define any subset transparently.  
-**What would change my mind:** a reproducibility failure, a licence restriction inconsistent with use, or a mismatch between the uploaded file and the public download.
+Decision 3 – Analytical cohort
+Options: Use all records for every calculation, use a complete historical cohort for dispute comparisons, or remove incomplete records without explanation.
+Criteria: Preserve data while keeping calculations and denominators accurate.
+Decision: I used the full dataset for overall complaint counts and timeliness, but selected 755,104 records received before 1 April 2017 for dispute-rate comparisons. April 2017 was partial, and records from May 2017 onward had no dispute status.
+What would change my mind: A validated dataset with complete dispute information for later periods would allow me to extend the comparison.
 
-## Decision 3 — Analytical cohort
-**Options:** (a) use all records for every measure; (b) use only the complete consumer-dispute period for dispute comparisons; (c) drop all records with missing values without explanation.  
-**Criteria:** preserve full-file analysis while avoiding misleading denominators.  
-**Decision:** use the full file for overall counts and timeliness, and a pre-1 April 2017 complete cohort (755,104 rows) for dispute-rate comparisons. April 2017 is partial and May 2017 onward has no dispute status.  
-**What would change my mind:** a validated source version with complete dispute status after March 2017.
+Decision 4 – Dashboard design
+Options: Display only a timeliness KPI, combine timeliness with dispute indicators, or present a written summary.
+Criteria: Clarity, managerial usefulness, transparency and accessibility.
+Decision: I combined timeliness and dispute rates, with sources and limitations. The dashboard presents 19.76% versus 12.05% as an association, not proof of causation. I excluded raw customer complaint narratives.
+What would change my mind: I would revise the design if user testing showed that people interpreted the comparison as proof that slower responses improve outcomes, could not understand the sources, or struggled to use it on mobile devices. I would improve its layout.
 
-## Decision 4 — Dashboard design
-**Options:** (a) show a single timeliness KPI; (b) show timeliness and the dispute indicator together with source, filter and caveats; (c) show only a narrative summary.  
-**Criteria:** answer the decision, reveal a hidden pattern, remain honest about limitations, work on mobile and avoid loading raw complaint narratives publicly.  
-**Decision:** choose option (b). The hidden figure compares dispute rates by timeliness in the complete cohort. The page labels it as an association, not causation.  
-**What would change my mind:** evidence that the visual creates a misleading inference that slower responses are better; if so, redesign the presentation and add stronger context.
+Decision 5 – Theory selection
+Options: Compare Weber’s bureaucratic theory with Bass’s transformational leadership, or use theory descriptively.
+Criteria: Explain standardised procedures and required leadership changes.
+Decision: I selected Weber (1922/1978) and Bass (1985), supported by Schein’s organisational culture model (2010) and Muller’s concept of metric fixation (2018). They explain how procedures, culture and targets influence complaint handling.
+What would change my mind: I would reconsider these theories if they did not explain proposed changes to procedures, employee discretion or performance measures, or if stronger evidence supported another framework.
 
-## Decision 5 — Theory lens
-**Options:** (a) compare two similar contemporary theories; (b) compare Weber's classical bureaucratic ideal type with Bass's transformational leadership; (c) use theory only descriptively.  
-**Criteria:** explain both the value and limits of standardised procedures and the leadership change needed.  
-**Decision:** compare Weber (1922/1978) and Bass (1985), apply Schein's three culture levels (2010), and use Muller's metric fixation (2018) as the human-factors lens.  
-**What would change my mind:** if the evidence and proposed design did not involve rules, incentives, employee discretion or performance measures.
+Decision 6 – Stakeholder request changed
+Options: Disclose unrestricted internal details, provide a generic closure message, or give an explanation and review route while protecting confidential information.
+Criteria: Customer understanding, accuracy, privacy, security and the right to challenge decisions.
+Decision: I chose the third option. Complaint ID 2094460 (2 September 2016, Credit card / Rewards) described a customer not given reasons for a rewards adjustment. I translated this need into a commitment to provide an explanation and next step and an update owner, without disclosing confidential internal controls.
+What would change my mind: I would review the approach if feedback or regulatory requirements showed explanations were insufficient, or if they created privacy or security risks. I would improve explanations while protecting confidential information.
 
-## Decision 6 — Stakeholder request changed
-**Options:** (a) promise unrestricted disclosure of every internal decision detail; (b) provide no explanation beyond a generic closure message; (c) provide a tailored explanation, an appropriate review route and a named update owner while protecting legitimate confidential controls.  
-**Criteria:** customer understanding, accuracy, privacy, security and the ability to review a decision.  
-**Decision:** choose option (c). The customer narrative for Complaint ID 2094460 (2 September 2016, Credit card / Rewards) says the customer “was not given any details as to why” a rewards adjustment had been made. The request for an explanation is changed into a commitment to provide a meaningful explanation and next step, not unrestricted internal disclosure.  
-**What would change my mind:** evidence that the explanation standard routinely withholds material information the customer needs to challenge an incorrect decision.
 
-## Decision 7 — AI suggestion rejected
-**Options:** accept an AI suggestion to interpret a higher dispute rate among timely responses as proof that fast replies cause dissatisfaction; or reject the causal claim and report a descriptive association only.  
-**Criteria:** whether the claim is supported by the design and variables in the source dataset.  
-**Decision:** reject the causal interpretation. The file is observational and lacks severity, complexity, customer satisfaction, repeat-contact and confirmed-resolution variables.  
-**What would change my mind:** a suitable causal design with validated outcome measures and controls for case mix—not another AI response agreeing with the claim.
 
-## Closing reflection on decision method
 
-My process combines data, independent checks, theory and stakeholder evidence. AI can assist with analysis and drafting, but cannot supply missing employee voices. I must guard against confirmation bias: when timely-response complaints showed a higher dispute rate, I could have treated this as proof of my hunch. Missing severity, complexity and case-mix variables required a qualified interpretation. I retain timely acknowledgement and define reversal evidence.
+Decision 7 – AI suggestion rejected
+Options: Accept AI’s suggestion that faster responses cause more disputes, or report only an association.
+Criteria: Whether the claim was supported by the dataset and research design.
+Decision: I rejected the causal interpretation. The observational data lacks severity, complexity, customer satisfaction, repeat-contact and confirmed-resolution measures. The difference between timely and non-timely response dispute rates therefore cannot prove that response speed caused disputes.
+What would change my mind: A suitable causal study with validated customer outcomes and controls for case differences.
+
+How I decide
+I combine personal judgement, data and AI assistance. I rely on the dataset for numerical findings and independently verify key figures using Python’s csv.DictReader. AI helps me plan analysis and develop ideas, but I check its suggestions against evidence. I consider limitations and practicality.
+
+A bias I caught in myself
+I recognised confirmation bias. I assumed faster responses did not always mean better outcomes. When I found dispute rates of 19.76% for timely responses and 12.05% for non-timely responses, I first viewed this as support for my assumption. I then recognised the risk of selective interpretation, checked the figures, considered missing variables and avoided causal claims. This taught me to challenge my assumptions rather than search only for supporting evidence.
